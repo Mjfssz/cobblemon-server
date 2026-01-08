@@ -1,2 +1,2 @@
-# cobblemon-server
+# servidor
 servidor modpack
